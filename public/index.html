@@ -34,6 +34,7 @@
 <svg class="sprite" aria-hidden="true" focusable="false">
   <symbol id="i-gh" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
   <symbol id="i-in" viewBox="0 0 16 16"><path fill="currentColor" d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15zm4.94 12.24V6.17h-2.4v7.22h2.4zm-1.2-8.2c.84 0 1.36-.56 1.36-1.25-.02-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .69.52 1.25 1.33 1.25h.01zm4.91 8.2V9.36c0-.22.02-.43.08-.59.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.28 0-1.85.7-2.17 1.19V6.17h-2.4c.03.68 0 7.22 0 7.22h2.4z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M8 3v10M3 8h10"/></symbol>
   <symbol id="i-out" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6 5h5v5"/></symbol>
   <symbol id="i-right" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></symbol>
   <symbol id="i-up" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M8 13V3M4 7l4-4 4 4"/></symbol>
@@ -158,12 +159,12 @@
       <article class="card stack-card" data-reveal>
         <h3>Networks</h3>
         <ul class="tags"><li>Cisco</li><li>TCP/IP</li><li>VLANs</li><li>Routing</li><li>Switching</li><li>SSH</li></ul>
-        <div class="used"><span>Used in</span><b>Enterprise Infrastructure Lab</b><b>Enterprise Network Design</b></div>
+        <div class="used"><span>Used in</span><b>Enterprise Infrastructure Lab</b><b>Enterprise Network Design</b><b>CCNA Packet Tracer Labs</b></div>
       </article>
       <article class="card stack-card" data-reveal>
         <h3>Software</h3>
         <ul class="tags"><li>C</li><li>C++</li><li>Python</li><li>Java</li><li>SQL</li></ul>
-        <div class="used"><span>Used in</span><b>N-Queens <em>C, C++</em></b><b>Smart Mirror <em>Python</em></b><b>HAN37 <em>SQL via MySQL</em></b></div>
+        <div class="used"><span>Used in</span><b>N-Queens <em>C, C++</em></b><b>PhishGuard <em>Python</em></b><b>Smart Mirror <em>Python</em></b><b>HAN37 <em>SQL via MySQL</em></b></div>
       </article>
       <article class="card stack-card" data-reveal>
         <h3>Systems &amp; IoT</h3>
@@ -274,36 +275,35 @@
     </div>
     <nav class="pj-index" aria-label="Projects" data-reveal>
       <a href="#p-lab"><span>01</span>Enterprise Infrastructure Lab</a>
-      <a href="#p-han37"><span>02</span>HAN37</a>
-      <a href="#p-pt"><span>03</span>Enterprise Network Design</a>
-      <a href="#p-mirror"><span>04</span>Smart Mirror</a>
-      <a href="#p-nq"><span>05</span>N-Queens</a>
+      <a href="#p-pg"><span>02</span>PhishGuard</a>
+      <a href="#p-ccna"><span>03</span>CCNA Packet Tracer Labs</a>
+      <a href="#p-pt"><span>04</span>Enterprise Network Design</a>
+      <a href="#p-mirror"><span>05</span>Smart Mirror</a>
+      <a href="#p-han37"><span>06</span>HAN37</a>
+      <a href="#p-nq"><span>07</span>N-Queens</a>
     </nav>
 
-    <!-- Enterprise Infrastructure Lab -->
     <article class="project" id="p-lab" aria-labelledby="p-lab-h">
-      <header class="pj-head" data-reveal>
-        <div class="pj-kick"><span class="badge ok">Implemented on real hardware</span><span>Infrastructure, networking, Raspberry Pi</span></div>
-        <h3 id="p-lab-h" class="pj-title">Enterprise Infrastructure Lab</h3>
-        <p class="pj-lede">A physical enterprise-style network I built to move beyond simulation: a managed Layer 3 switch, three Raspberry Pi servers, hand-terminated cabling and real client devices.</p>
-        <a class="repo-link" href="https://github.com/BatuhanCakmak4/physical-raspberryPi-network-lab" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and configuration files<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
-      </header>
-
-      <figure class="shot hero-shot" data-f="13-physical-lab-overview.jpg" data-reveal><figcaption class="shot-bar">The physical lab</figcaption><button class="shot-view" type="button" aria-label="View larger: The physical lab"><img src="images/13-physical-lab-overview.jpg" alt="The physical lab" loading="lazy" width="1600" height="1390"></button></figure>
-
-      <div class="chapter">
-        <div class="ch-text" data-reveal><p class="ch-step">Physical layer</p><h4>Cables I prepared and tested myself.</h4><p>UTP preparation, RJ45 termination, crimping and continuity tests came before any configuration.</p></div>
-        <div class="gallery g2" data-reveal>
-          <figure class="shot" data-f="14-cable-crimping-tools.jpg"><figcaption class="shot-bar">Crimping tools</figcaption><button class="shot-view" type="button" aria-label="View larger: Crimping tools"><img src="images/14-cable-crimping-tools.jpg" alt="Crimping tools" loading="lazy" width="1200" height="1600"></button></figure>
-          <figure class="shot" data-f="17-utp-wire-preparation.jpg"><figcaption class="shot-bar">UTP wire preparation</figcaption><button class="shot-view" type="button" aria-label="View larger: UTP wire preparation"><img src="images/17-utp-wire-preparation.jpg" alt="UTP wire preparation" loading="lazy" width="1200" height="1600"></button></figure>
-          <figure class="shot" data-f="15-cable-test-result.jpg"><figcaption class="shot-bar">Cable test result</figcaption><button class="shot-view" type="button" aria-label="View larger: Cable test result"><img src="images/15-cable-test-result.jpg" alt="Cable test result" loading="lazy" width="1200" height="1600"></button></figure>
-          <figure class="shot" data-f="16-testing-workstation.jpg"><figcaption class="shot-bar">Testing workstation</figcaption><button class="shot-view" type="button" aria-label="View larger: Testing workstation"><img src="images/16-testing-workstation.jpg" alt="Testing workstation" loading="lazy" width="1600" height="1120"></button></figure>
+      <div class="pj-row" data-reveal>
+        <div class="pj-text">
+          <div class="pj-kick"><span class="badge ok">Implemented on real hardware</span><span>Infrastructure, networking, Raspberry Pi</span></div>
+          <h3 id="p-lab-h" class="pj-title">Enterprise Infrastructure Lab</h3>
+          <p class="pj-lede">A physical enterprise-style network I built to move beyond simulation: a managed Layer 3 switch, three Raspberry Pi servers, hand-terminated cabling and real client devices.</p>
+          <ul class="lst"><li>VLAN 10 Clients, 99 Management, 100 Servers</li><li>ISC DHCP with DHCP relay</li><li>BIND9 internal DNS and Nginx web server</li></ul>
+          <a class="repo-link" href="https://github.com/BatuhanCakmak4/physical-raspberryPi-network-lab" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and configuration files<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="pj-media">
+          <figure class="shot main" data-f="13-physical-lab-overview.jpg"><button class="shot-view" type="button" aria-label="View larger: The physical lab"><img src="images/thumb/13-physical-lab-overview.webp" data-full="images/13-physical-lab-overview.jpg" alt="The physical lab" loading="lazy" width="960" height="834"></button><figcaption class="shot-bar">The physical lab</figcaption></figure>
+          <div class="thumbs">
+            <figure class="shot th" data-f="14-cable-crimping-tools.jpg"><button class="shot-view" type="button" aria-label="View larger: Crimping tools"><img src="images/thumb/14-cable-crimping-tools.webp" data-full="images/14-cable-crimping-tools.jpg" alt="Crimping tools" loading="lazy" width="480" height="640"></button><figcaption class="shot-bar">Crimping tools</figcaption></figure>
+            <figure class="shot th" data-f="15-cable-test-result.jpg"><button class="shot-view" type="button" aria-label="View larger: Cable test result"><img src="images/thumb/15-cable-test-result.webp" data-full="images/15-cable-test-result.jpg" alt="Cable test result" loading="lazy" width="480" height="640"></button><figcaption class="shot-bar">Cable test result</figcaption></figure>
+            <figure class="shot th" data-f="01-dashboard-overview.png"><button class="shot-view" type="button" aria-label="View larger: Internal dashboard"><img class="top" src="images/thumb/01-dashboard-overview.webp" data-full="images/01-dashboard-overview.png" alt="Internal dashboard" loading="lazy" width="480" height="300"></button><figcaption class="shot-bar">Internal dashboard</figcaption></figure>
+            <figure class="shot th" data-f="19-switch-vlan-overview.png"><button class="shot-view" type="button" aria-label="View larger: Switch VLAN overview"><img class="top" src="images/thumb/19-switch-vlan-overview.webp" data-full="images/19-switch-vlan-overview.png" alt="Switch VLAN overview" loading="lazy" width="480" height="208"></button><figcaption class="shot-bar">Switch VLAN overview</figcaption></figure>
+          </div>
         </div>
       </div>
-
-      <div class="chapter">
-        <div class="ch-text" data-reveal><p class="ch-step">Network layer</p><h4>One switch, three VLANs, routed internally.</h4><p>The Aruba 2930F JL256A routes between Clients, Management and Servers. DHCP relay carries client requests across the VLAN boundary.</p></div>
-        <div data-reveal>
+      <details class="more"><summary><span>Topology, more photos and roadmap</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="more-in">
           <div class="diagram topo" id="topo">
             <svg viewBox="0 0 1000 400" role="img" aria-label="Windows client in VLAN 10 connects to the Aruba 2930F, which connects to DHCP, DNS and web Raspberry Pi servers in VLAN 100. Management MacBook in VLAN 99. Planned wireless AP and gateway are dashed.">
               <defs><path id="p1" d="M170 198H700V200H800"/><path id="p2" d="M170 198H700V332H800"/></defs>
@@ -326,110 +326,167 @@
           </div>
           <div class="seg" id="sb" data-i18n-skip role="tablist" aria-label="Packet journey"></div>
           <p class="seg-desc" id="sd" data-i18n-skip aria-live="polite"></p>
-          <div class="gallery g2">
-            <figure class="shot" data-f="19-switch-vlan-overview.png"><figcaption class="shot-bar">Switch VLAN overview</figcaption><button class="shot-view" type="button" aria-label="View larger: Switch VLAN overview"><img class="fit" src="images/19-switch-vlan-overview.png" alt="Switch VLAN overview" loading="lazy" width="1130" height="490"></button></figure>
-            <figure class="shot" data-f="20-switch-layer3-routing.png"><figcaption class="shot-bar">Layer 3 routing on the switch</figcaption><button class="shot-view" type="button" aria-label="View larger: Layer 3 routing on the switch"><img class="fit" src="images/20-switch-layer3-routing.png" alt="Layer 3 routing on the switch" loading="lazy" width="1132" height="592"></button></figure>
+          <p class="more-p" data-i18n-html="lab-services">ISC DHCP serves the wired client scope. BIND9 answers for the internal <code>lab.home.arpa</code> zone, and Nginx hosts a custom dashboard at <code>web.lab.home.arpa</code>.</p>
+          <p class="more-p">A Windows laptop on VLAN 10 received 192.168.10.50 through DHCP relay. A MacBook administered the switch from the management VLAN.</p>
+          <div class="more-gallery">
+            <figure class="shot cap" data-f="17-utp-wire-preparation.jpg"><button class="shot-view" type="button" aria-label="View larger: UTP wire preparation"><img src="images/thumb/17-utp-wire-preparation.webp" data-full="images/17-utp-wire-preparation.jpg" alt="UTP wire preparation" loading="lazy" width="640" height="853"></button><figcaption class="shot-bar">UTP wire preparation</figcaption></figure>
+            <figure class="shot cap" data-f="16-testing-workstation.jpg"><button class="shot-view" type="button" aria-label="View larger: Testing workstation"><img src="images/thumb/16-testing-workstation.webp" data-full="images/16-testing-workstation.jpg" alt="Testing workstation" loading="lazy" width="640" height="448"></button><figcaption class="shot-bar">Testing workstation</figcaption></figure>
+            <figure class="shot cap" data-f="20-switch-layer3-routing.png"><button class="shot-view" type="button" aria-label="View larger: Layer 3 routing on the switch"><img class="fit" src="images/thumb/20-switch-layer3-routing.webp" data-full="images/20-switch-layer3-routing.png" alt="Layer 3 routing on the switch" loading="lazy" width="640" height="335"></button><figcaption class="shot-bar">Layer 3 routing on the switch</figcaption></figure>
+            <figure class="shot cap" data-f="09-dhcp-lease-process.png"><button class="shot-view" type="button" aria-label="View larger: DHCP lease process"><img class="fit" src="images/thumb/09-dhcp-lease-process.webp" data-full="images/09-dhcp-lease-process.png" alt="DHCP lease process" loading="lazy" width="640" height="220"></button><figcaption class="shot-bar">DHCP lease process</figcaption></figure>
+            <figure class="shot cap" data-f="04-dns-dig-web-record.png"><button class="shot-view" type="button" aria-label="View larger: DNS query"><img class="fit" src="images/thumb/04-dns-dig-web-record.webp" data-full="images/04-dns-dig-web-record.png" alt="DNS query" loading="lazy" width="640" height="342"></button><figcaption class="shot-bar">DNS query</figcaption></figure>
+            <figure class="shot cap" data-f="12-nginx-service-active.png"><button class="shot-view" type="button" aria-label="View larger: Nginx service"><img class="fit" src="images/thumb/12-nginx-service-active.webp" data-full="images/12-nginx-service-active.png" alt="Nginx service" loading="lazy" width="640" height="300"></button><figcaption class="shot-bar">Nginx service</figcaption></figure>
+            <figure class="shot cap" data-f="18-windows-dhcp-client-lease.png"><button class="shot-view" type="button" aria-label="View larger: Windows lease"><img class="fit" src="images/thumb/18-windows-dhcp-client-lease.webp" data-full="images/18-windows-dhcp-client-lease.png" alt="Windows lease" loading="lazy" width="640" height="316"></button><figcaption class="shot-bar">Windows lease</figcaption></figure>
+            <figure class="shot cap" data-f="06-dns-name-resolution-ping.png"><button class="shot-view" type="button" aria-label="View larger: Name resolution"><img class="fit" src="images/thumb/06-dns-name-resolution-ping.webp" data-full="images/06-dns-name-resolution-ping.png" alt="Name resolution" loading="lazy" width="640" height="369"></button><figcaption class="shot-bar">Name resolution</figcaption></figure>
+          </div>
+          <div class="scope"><div class="card"><h4>Implemented</h4><ul class="lst"><li>VLAN 10 Clients, 99 Management, 100 Servers</li><li>Layer 3 routing on the Aruba 2930F</li><li>ISC DHCP with DHCP relay</li><li>BIND9 internal DNS and Nginx web server</li><li>Static server addressing, dynamic client addressing</li><li>Windows DHCP validation, configuration backups</li></ul></div><div class="card dashed"><h4 class="mu">Roadmap, not built yet</h4><ul class="lst rm"><li>VLAN 20 wireless and Aruba access point</li><li>Internet gateway, NAT/PAT</li><li>Firewall and ACLs</li><li>Monitoring and logging</li><li>VPN, IDS/IPS, DMZ</li></ul></div></div>
+        </div>
+      </details>
+    </article>
+
+    <article class="project" id="p-pg" aria-labelledby="p-pg-h">
+      <div class="pj-row" data-reveal>
+        <div class="pj-text">
+          <div class="pj-kick"><span class="badge ok">Working project</span><span>Cybersecurity, Chrome extension, Python</span></div>
+          <h3 id="p-pg-h" class="pj-title">PhishGuard</h3>
+          <p class="pj-lede">A Chrome extension that scores the phishing risk of Gmail and Outlook emails from 0 to 100 and explains the reasons in Turkish and English.</p>
+          <ul class="lst"><li>Checks the wording, links, attachments and sender inside the browser</li><li>Warns before risky links and changed bank details</li><li>A panel where IT teams review reported emails and run phishing drills</li></ul>
+          <p class="small">My idea and direction, developed with AI assistance. The score is a risk signal, not a final verdict.</p>
+          <a class="repo-link" href="https://github.com/BatuhanCakmak4/phishguard" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and documentation<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="pj-media">
+          <figure class="shot main" data-f="phishguard-report.webp"><button class="shot-view" type="button" aria-label="View larger: Why an email looks risky"><img class="top" src="images/thumb/phishguard-report.webp" data-full="images/phishguard-report.webp" alt="Why an email looks risky" loading="lazy" width="960" height="797"></button><figcaption class="shot-bar">Why an email looks risky</figcaption></figure>
+          <div class="thumbs">
+            <figure class="shot th" data-f="phishguard-email.webp"><button class="shot-view" type="button" aria-label="View larger: Warning inside the email"><img class="top" src="images/thumb/phishguard-email.webp" data-full="images/phishguard-email.webp" alt="Warning inside the email" loading="lazy" width="480" height="470"></button><figcaption class="shot-bar">Warning inside the email</figcaption></figure>
+            <figure class="shot th" data-f="phishguard-link-warning.webp"><button class="shot-view" type="button" aria-label="View larger: Link warning"><img src="images/thumb/phishguard-link-warning.webp" data-full="images/phishguard-link-warning.webp" alt="Link warning" loading="lazy" width="480" height="424"></button><figcaption class="shot-bar">Link warning</figcaption></figure>
+            <figure class="shot th" data-f="phishguard-panel.webp"><button class="shot-view" type="button" aria-label="View larger: IT panel"><img class="top" src="images/thumb/phishguard-panel.webp" data-full="images/phishguard-panel.webp" alt="IT panel" loading="lazy" width="480" height="491"></button><figcaption class="shot-bar">IT panel</figcaption></figure>
+            <figure class="shot th" data-f="phishguard-drill.webp"><button class="shot-view" type="button" aria-label="View larger: Phishing drill results"><img class="top" src="images/thumb/phishguard-drill.webp" data-full="images/phishguard-drill.webp" alt="Phishing drill results" loading="lazy" width="480" height="387"></button><figcaption class="shot-bar">Phishing drill results</figcaption></figure>
           </div>
         </div>
       </div>
-
-      <div class="chapter">
-        <div class="ch-text" data-reveal><p class="ch-step">Services</p><h4>DHCP, DNS and a web server on Raspberry Pi.</h4><p data-i18n-html="lab-services">ISC DHCP serves the wired client scope. BIND9 answers for the internal <code>lab.home.arpa</code> zone, and Nginx hosts a custom dashboard at <code>web.lab.home.arpa</code>.</p></div>
-        <div class="gallery g2" data-reveal>
-          <figure class="shot" data-f="01-dashboard-overview.png"><figcaption class="shot-bar">Internal dashboard</figcaption><button class="shot-view" type="button" aria-label="View larger: Internal dashboard"><img class="top" src="images/01-dashboard-overview.png" alt="Internal dashboard" loading="lazy" width="1800" height="1125"></button></figure>
-          <figure class="shot" data-f="09-dhcp-lease-process.png"><figcaption class="shot-bar">DHCP lease process</figcaption><button class="shot-view" type="button" aria-label="View larger: DHCP lease process"><img class="fit" src="images/09-dhcp-lease-process.png" alt="DHCP lease process" loading="lazy" width="1250" height="430"></button></figure>
-          <figure class="shot" data-f="04-dns-dig-web-record.png"><figcaption class="shot-bar">DNS query</figcaption><button class="shot-view" type="button" aria-label="View larger: DNS query"><img class="fit" src="images/04-dns-dig-web-record.png" alt="DNS query" loading="lazy" width="1800" height="963"></button></figure>
-          <figure class="shot" data-f="12-nginx-service-active.png"><figcaption class="shot-bar">Nginx service</figcaption><button class="shot-view" type="button" aria-label="View larger: Nginx service"><img class="fit" src="images/12-nginx-service-active.png" alt="Nginx service" loading="lazy" width="980" height="460"></button></figure>
-        </div>
-      </div>
-
-      <div class="chapter">
-        <div class="ch-text" data-reveal><p class="ch-step">Validation</p><h4>Tested from real devices.</h4><p>A Windows laptop on VLAN 10 received 192.168.10.50 through DHCP relay. A MacBook administered the switch from the management VLAN.</p></div>
-        <div class="gallery g3" data-reveal>
-          <figure class="shot" data-f="18-windows-dhcp-client-lease.png"><figcaption class="shot-bar">Windows lease</figcaption><button class="shot-view" type="button" aria-label="View larger: Windows lease"><img class="fit" src="images/18-windows-dhcp-client-lease.png" alt="Windows lease" loading="lazy" width="1790" height="885"></button></figure>
-          <figure class="shot" data-f="06-dns-name-resolution-ping.png"><figcaption class="shot-bar">Name resolution</figcaption><button class="shot-view" type="button" aria-label="View larger: Name resolution"><img class="fit" src="images/06-dns-name-resolution-ping.png" alt="Name resolution" loading="lazy" width="1126" height="650"></button></figure>
-          <figure class="shot" data-f="03-macbook-management-network.png"><figcaption class="shot-bar">Management network</figcaption><button class="shot-view" type="button" aria-label="View larger: Management network"><img class="fit" src="images/03-macbook-management-network.png" alt="Management network" loading="lazy" width="1052" height="762"></button></figure>
-        </div>
-      </div>
-
-      <div class="scope" data-reveal>
-        <div class="card"><h4>Implemented</h4><ul class="lst"><li>VLAN 10 Clients, 99 Management, 100 Servers</li><li>Layer 3 routing on the Aruba 2930F</li><li>ISC DHCP with DHCP relay</li><li>BIND9 internal DNS and Nginx web server</li><li>Static server addressing, dynamic client addressing</li><li>Windows DHCP validation, configuration backups</li></ul></div>
-        <div class="card dashed"><h4 class="mu">Roadmap, not built yet</h4><ul class="lst rm"><li>VLAN 20 wireless and Aruba access point</li><li>Internet gateway, NAT/PAT</li><li>Firewall and ACLs</li><li>Monitoring and logging</li><li>VPN, IDS/IPS, DMZ</li></ul></div>
-      </div>
     </article>
 
-    <!-- HAN37 -->
-    <article class="project" id="p-han37" aria-labelledby="p-han37-h">
-      <header class="pj-head" data-reveal>
-        <div class="pj-kick"><span class="badge wip">Work in progress</span><span>Full-stack, IoT, embedded systems</span></div>
-        <h3 id="p-han37-h" class="pj-title">HAN37</h3>
-        <p class="pj-lede">Where a web application meets a sensor.</p>
-        <a class="repo-link" href="https://github.com/BatuhanCakmak4/han37-personal-iot-platform" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and demo videos<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
-      </header>
-      <ol class="chain" aria-label="Data flow" data-reveal>
-        <li>Web application</li><li>Node.js · Express</li><li>Serial port</li><li>Arduino</li><li>Temperature / humidity sensor</li>
-      </ol>
-      <div class="gallery g-wide" data-reveal>
-        <figure class="shot" data-f="control-center.png"><figcaption class="shot-bar">Control Center</figcaption><button class="shot-view" type="button" aria-label="View larger: Control Center"><img class="top" src="images/control-center.png" alt="Control Center" loading="lazy" width="2048" height="1280"></button></figure>
-        <figure class="shot" data-f="arduino-hardware.jpg"><figcaption class="shot-bar">Arduino prototype</figcaption><button class="shot-view" type="button" aria-label="View larger: Arduino prototype"><img src="images/arduino-hardware.jpg" alt="Arduino prototype" loading="lazy" width="2048" height="1152"></button></figure>
-      </div>
-      <div class="split" data-reveal>
-        <div class="prose">
-          <p data-i18n-html="han37-flow">Users sign in with session-based authentication and bcrypt password checks, then reach a Control Center, a calendar and the Smart Room module. The server reads JSON from the Arduino over USB serial, exposes it at <code>/api/sensor</code>, retries the connection if it drops, and stores data in MySQL.</p>
-          <p class="small">Node.js, Express, MySQL, express-session, bcryptjs, SerialPort, Arduino, dotenv. Still in development, not a finished product.</p>
+    <article class="project" id="p-ccna" aria-labelledby="p-ccna-h">
+      <div class="pj-row" data-reveal>
+        <div class="pj-text">
+          <div class="pj-kick"><span class="badge wip">Ongoing</span><span>CCNA, Cisco IOS, Wireshark</span></div>
+          <h3 id="p-ccna-h" class="pj-title">CCNA Packet Tracer Labs</h3>
+          <p class="pj-lede">Hands-on labs I create while preparing for the CCNA, each with its topology, configuration and tests.</p>
+          <ul class="lst"><li>Static routing, VLANs and 802.1Q trunking</li><li>DHCP on a router, DHCP server and relay</li><li>Static NAT, dynamic NAT and PAT</li><li>Standard, extended and named ACLs</li></ul>
+          <a class="repo-link" href="https://github.com/BatuhanCakmak4/ccna-packet-tracer-labs" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and lab files<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
         </div>
-        <div class="gallery g2">
-          <figure class="shot" data-f="login.png"><figcaption class="shot-bar">Login</figcaption><button class="shot-view" type="button" aria-label="View larger: Login"><img class="top" src="images/login.png" alt="Login" loading="lazy" width="2048" height="1280"></button></figure>
-          <figure class="shot" data-f="calendar.png"><figcaption class="shot-bar">Calendar</figcaption><button class="shot-view" type="button" aria-label="View larger: Calendar"><img class="top" src="images/calendar.png" alt="Calendar" loading="lazy" width="2048" height="1280"></button></figure>
+        <div class="pj-media">
+          <figure class="shot main white" data-f="ccna-enterprise.png"><button class="shot-view" type="button" aria-label="View larger: Enterprise network lab"><img class="fit" src="images/thumb/ccna-enterprise.webp" data-full="images/ccna-enterprise.png" alt="Enterprise network lab" loading="lazy" width="1200" height="534"></button><figcaption class="shot-bar">Enterprise network lab</figcaption></figure>
+          <div class="thumbs">
+            <figure class="shot th white" data-f="ccna-pat.png"><button class="shot-view" type="button" aria-label="View larger: PAT"><img class="fit" src="images/thumb/ccna-pat.webp" data-full="images/ccna-pat.png" alt="PAT" loading="lazy" width="480" height="181"></button><figcaption class="shot-bar">PAT</figcaption></figure>
+            <figure class="shot th white" data-f="ccna-trunk.png"><button class="shot-view" type="button" aria-label="View larger: Trunk mode"><img class="fit" src="images/thumb/ccna-trunk.webp" data-full="images/ccna-trunk.png" alt="Trunk mode" loading="lazy" width="480" height="406"></button><figcaption class="shot-bar">Trunk mode</figcaption></figure>
+            <figure class="shot th white" data-f="ccna-extended-acl.png"><button class="shot-view" type="button" aria-label="View larger: Extended ACL"><img class="fit" src="images/thumb/ccna-extended-acl.webp" data-full="images/ccna-extended-acl.png" alt="Extended ACL" loading="lazy" width="480" height="393"></button><figcaption class="shot-bar">Extended ACL</figcaption></figure>
+            <figure class="shot th white" data-f="ccna-dhcp-relay.png"><button class="shot-view" type="button" aria-label="View larger: DHCP server and relay"><img class="fit" src="images/thumb/ccna-dhcp-relay.webp" data-full="images/ccna-dhcp-relay.png" alt="DHCP server and relay" loading="lazy" width="480" height="260"></button><figcaption class="shot-bar">DHCP server and relay</figcaption></figure>
+          </div>
         </div>
       </div>
+      <details class="more"><summary><span>See the other 9 labs</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="more-in">
+          <div class="more-gallery">
+            <figure class="shot cap white" data-f="ccna-static-routing.png"><button class="shot-view" type="button" aria-label="View larger: Static routing"><img class="fit" src="images/thumb/ccna-static-routing.webp" data-full="images/ccna-static-routing.png" alt="Static routing" loading="lazy" width="640" height="369"></button><figcaption class="shot-bar">Static routing</figcaption></figure>
+            <figure class="shot cap white" data-f="ccna-static-nat.png"><button class="shot-view" type="button" aria-label="View larger: Static NAT"><img class="fit" src="images/thumb/ccna-static-nat.webp" data-full="images/ccna-static-nat.png" alt="Static NAT" loading="lazy" width="640" height="288"></button><figcaption class="shot-bar">Static NAT</figcaption></figure>
+            <figure class="shot cap white" data-f="ccna-dynamic-nat.png"><button class="shot-view" type="button" aria-label="View larger: Dynamic NAT"><img class="fit" src="images/thumb/ccna-dynamic-nat.webp" data-full="images/ccna-dynamic-nat.png" alt="Dynamic NAT" loading="lazy" width="640" height="193"></button><figcaption class="shot-bar">Dynamic NAT</figcaption></figure>
+            <figure class="shot cap white" data-f="ccna-dhcp-router.png"><button class="shot-view" type="button" aria-label="View larger: DHCP on a router"><img class="fit" src="images/thumb/ccna-dhcp-router.webp" data-full="images/ccna-dhcp-router.png" alt="DHCP on a router" loading="lazy" width="595" height="470"></button><figcaption class="shot-bar">DHCP on a router</figcaption></figure>
+            <figure class="shot cap white" data-f="ccna-standard-acl.png"><button class="shot-view" type="button" aria-label="View larger: Standard ACL"><img class="fit" src="images/thumb/ccna-standard-acl.webp" data-full="images/ccna-standard-acl.png" alt="Standard ACL" loading="lazy" width="640" height="255"></button><figcaption class="shot-bar">Standard ACL</figcaption></figure>
+            <figure class="shot cap white" data-f="ccna-named-standard-acl.png"><button class="shot-view" type="button" aria-label="View larger: Named standard ACL"><img class="fit" src="images/thumb/ccna-named-standard-acl.webp" data-full="images/ccna-named-standard-acl.png" alt="Named standard ACL" loading="lazy" width="566" height="495"></button><figcaption class="shot-bar">Named standard ACL</figcaption></figure>
+            <figure class="shot cap white" data-f="ccna-named-extended-acl.png"><button class="shot-view" type="button" aria-label="View larger: Named extended ACL"><img class="fit" src="images/thumb/ccna-named-extended-acl.webp" data-full="images/ccna-named-extended-acl.png" alt="Named extended ACL" loading="lazy" width="640" height="337"></button><figcaption class="shot-bar">Named extended ACL</figcaption></figure>
+            <figure class="shot cap white" data-f="ccna-telnet-acl.png"><button class="shot-view" type="button" aria-label="View larger: Telnet ACL"><img class="fit" src="images/thumb/ccna-telnet-acl.webp" data-full="images/ccna-telnet-acl.png" alt="Telnet ACL" loading="lazy" width="640" height="375"></button><figcaption class="shot-bar">Telnet ACL</figcaption></figure>
+            <figure class="shot cap" data-f="ccna-arp.png"><button class="shot-view" type="button" aria-label="View larger: ARP traffic in Wireshark"><img class="fit" src="images/thumb/ccna-arp.webp" data-full="images/ccna-arp.png" alt="ARP traffic in Wireshark" loading="lazy" width="640" height="87"></button><figcaption class="shot-bar">ARP traffic in Wireshark</figcaption></figure>
+          </div>
+        </div>
+      </details>
     </article>
 
-    <!-- Packet Tracer -->
     <article class="project" id="p-pt" aria-labelledby="p-pt-h">
-      <header class="pj-head" data-reveal>
-        <div class="pj-kick"><span class="badge ok">Configured and documented</span><span>Networking, Cisco, Packet Tracer</span></div>
-        <h3 id="p-pt-h" class="pj-title">Enterprise Network Design</h3>
-        <p class="pj-lede">A simulated company split into IT, Human Resources, Finance and Sales, with Cisco 2911 routers and 2960 switches. The repository includes the exported router and switch configurations, so the design is documented and not only drawn.</p>
-        <a class="repo-link" href="https://github.com/BatuhanCakmak4/enterprise-network-packet-tracer" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and exported configurations<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
-      </header>
-      <figure class="shot paper" data-f="assets/topology.png" data-reveal><figcaption class="shot-bar">Network topology</figcaption><button class="shot-view" type="button" aria-label="View larger: Network topology"><img src="assets/topology.png" alt="Packet Tracer network topology with IT, HR, Finance and Sales departments" loading="lazy" width="811" height="520"></button></figure>
-      <div class="scope" data-reveal>
-        <div class="card"><h4>Implemented</h4><ul class="lst"><li>IPv4 addressing and subnetting for each department</li><li>VLAN segmentation, 802.1Q trunking, PVST</li><li>Router-on-a-stick inter-VLAN routing</li><li data-i18n-html="pt-static"><b>Static routing</b> between the four routers</li><li>Centralized DHCP with relay, and DNS</li><li>Management VLANs, SSH, wireless networking</li></ul></div>
-        <div class="card dashed"><h4 class="mu">Planned, not implemented</h4><ul class="lst rm"><li>OSPF</li><li>Extended ACLs, broader SSH management</li><li>Port security, DHCP snooping</li><li>Firewall integration, NAT, simulated Internet</li><li>Syslog, NTP, monitoring</li></ul></div>
+      <div class="pj-row" data-reveal>
+        <div class="pj-text">
+          <div class="pj-kick"><span class="badge ok">Configured and documented</span><span>Networking, Cisco, Packet Tracer</span></div>
+          <h3 id="p-pt-h" class="pj-title">Enterprise Network Design</h3>
+          <p class="pj-lede">A simulated company split into IT, Human Resources, Finance and Sales, with Cisco 2911 routers and 2960 switches. The repository includes the exported router and switch configurations, so the design is documented and not only drawn.</p>
+          <ul class="lst"><li>VLAN segmentation, 802.1Q trunking, PVST</li><li>Router-on-a-stick inter-VLAN routing</li><li>Centralized DHCP with relay, and DNS</li></ul>
+          <a class="repo-link" href="https://github.com/BatuhanCakmak4/enterprise-network-packet-tracer" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and exported configurations<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="pj-media">
+          <figure class="shot main white" data-f="topology.png"><button class="shot-view" type="button" aria-label="View larger: Network topology"><img class="fit" src="images/thumb/topology.webp" data-full="assets/topology.png" alt="Packet Tracer network topology with IT, HR, Finance and Sales departments" loading="lazy" width="809" height="511"></button><figcaption class="shot-bar">Network topology</figcaption></figure>
+        </div>
       </div>
+      <details class="more"><summary><span>Implemented and planned</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="more-in">
+          <div class="scope"><div class="card"><h4>Implemented</h4><ul class="lst"><li>IPv4 addressing and subnetting for each department</li><li>VLAN segmentation, 802.1Q trunking, PVST</li><li>Router-on-a-stick inter-VLAN routing</li><li data-i18n-html="pt-static"><b>Static routing</b> between the four routers</li><li>Centralized DHCP with relay, and DNS</li><li>Management VLANs, SSH, wireless networking</li></ul></div><div class="card dashed"><h4 class="mu">Planned, not implemented</h4><ul class="lst rm"><li>OSPF</li><li>Extended ACLs, broader SSH management</li><li>Port security, DHCP snooping</li><li>Firewall integration, NAT, simulated Internet</li><li>Syslog, NTP, monitoring</li></ul></div></div>
+        </div>
+      </details>
     </article>
 
-    <!-- Smart Mirror + N-Queens -->
-    <div class="duo">
-      <article class="project card mini" id="p-mirror" aria-labelledby="p-mirror-h" data-reveal>
-        <div class="pj-kick"><span class="badge wip">In development</span><span>Raspberry Pi, APIs</span></div>
-        <h3 id="p-mirror-h" class="pj-title sm">Smart Mirror</h3>
-        <p>A Flask dashboard for a Raspberry Pi mirror. Mock and raspberrypi modes let me build and test away from the device.</p>
-        <div class="diagram">
+    <article class="project" id="p-mirror" aria-labelledby="p-mirror-h">
+      <div class="pj-row" data-reveal>
+        <div class="pj-text">
+          <div class="pj-kick"><span class="badge wip">In development</span><span>Raspberry Pi, APIs</span></div>
+          <h3 id="p-mirror-h" class="pj-title">Smart Mirror</h3>
+          <p class="pj-lede">A Flask dashboard for a Raspberry Pi mirror. Mock and raspberrypi modes let me build and test away from the device.</p>
+          <ul class="lst"><li>Weather with caching and offline fallback</li><li>Spotify Now Playing</li><li>Apple/iCloud Calendar over CalDAV</li></ul>
+          <a class="repo-link" href="https://github.com/BatuhanCakmak4/smart-mirror-pi" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="pj-media">
+          <div class="diagram">
           <svg viewBox="0 0 500 250" role="img" aria-label="Open-Meteo, Spotify Web API and iCloud CalDAV feed a Flask server that serves the dashboard"><g class="tp"><path d="M170 50H260V125H300"/><path d="M170 125H300"/><path d="M170 200H260V125"/></g><rect class="nb" x="20" y="30" width="150" height="40" rx="8"/><text class="tt" x="95" y="55" text-anchor="middle">Open-Meteo</text><rect class="nb" x="20" y="105" width="150" height="40" rx="8"/><text class="tt" x="95" y="130" text-anchor="middle">Spotify Web API</text><rect class="nb" x="20" y="180" width="150" height="40" rx="8"/><text class="tt" x="95" y="205" text-anchor="middle">iCloud CalDAV</text><rect class="nb a sw" x="300" y="95" width="180" height="60" rx="10"/><text class="tt" x="390" y="121" text-anchor="middle">Flask on Raspberry Pi</text><text class="ts" x="390" y="140" text-anchor="middle">HTML · CSS · JavaScript</text><g class="pkts"><circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M170 125H300"/></circle></g></svg>
         </div>
-        <ul class="lst"><li>Dashboard, clock and greeting with mock data</li><li>Weather with caching and offline fallback</li><li>Spotify Now Playing</li><li>Apple/iCloud Calendar over CalDAV</li></ul>
-        <p class="small">The repository has no screenshots yet, so none are shown.</p>
-        <a class="repo-link" href="https://github.com/BatuhanCakmak4/smart-mirror-pi" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
-      </article>
-      <article class="project card mini" id="p-nq" aria-labelledby="p-nq-h" data-reveal>
-        <div class="pj-kick"><span class="badge ok">Rebuilt</span><span>C, C++, SFML</span></div>
-        <h3 id="p-nq-h" class="pj-title sm">N-Queens</h3>
-        <p>A project that shows where I started and how far I have come.</p>
-        <ol class="then-now">
+        </div>
+      </div>
+    </article>
+
+    <article class="project" id="p-han37" aria-labelledby="p-han37-h">
+      <div class="pj-row" data-reveal>
+        <div class="pj-text">
+          <div class="pj-kick"><span class="badge wip">Work in progress</span><span>Full-stack, IoT, embedded systems</span></div>
+          <h3 id="p-han37-h" class="pj-title">HAN37</h3>
+          <p class="pj-lede">Where a web application meets a sensor.</p>
+          <p class="pj-body" data-i18n-html="han37-flow">Users sign in with session-based authentication and bcrypt password checks, then reach a Control Center, a calendar and the Smart Room module. The server reads JSON from the Arduino over USB serial, exposes it at <code>/api/sensor</code>, retries the connection if it drops, and stores data in MySQL.</p>
+          <a class="repo-link" href="https://github.com/BatuhanCakmak4/han37-personal-iot-platform" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository and demo videos<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="pj-media">
+          <figure class="shot main" data-f="control-center.png"><button class="shot-view" type="button" aria-label="View larger: Control Center"><img class="top" src="images/thumb/control-center.webp" data-full="images/control-center.png" alt="Control Center" loading="lazy" width="960" height="600"></button><figcaption class="shot-bar">Control Center</figcaption></figure>
+          <div class="thumbs t3">
+            <figure class="shot th" data-f="arduino-hardware.jpg"><button class="shot-view" type="button" aria-label="View larger: Arduino prototype"><img src="images/thumb/arduino-hardware.webp" data-full="images/arduino-hardware.jpg" alt="Arduino prototype" loading="lazy" width="480" height="270"></button><figcaption class="shot-bar">Arduino prototype</figcaption></figure>
+            <figure class="shot th" data-f="login.png"><button class="shot-view" type="button" aria-label="View larger: Login"><img class="top" src="images/thumb/login.webp" data-full="images/login.png" alt="Login" loading="lazy" width="480" height="300"></button><figcaption class="shot-bar">Login</figcaption></figure>
+            <figure class="shot th" data-f="calendar.png"><button class="shot-view" type="button" aria-label="View larger: Calendar"><img class="top" src="images/thumb/calendar.webp" data-full="images/calendar.png" alt="Calendar" loading="lazy" width="480" height="300"></button><figcaption class="shot-bar">Calendar</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <details class="more"><summary><span>Data flow</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="more-in">
+          <ol class="chain" aria-label="Data flow">
+        <li>Web application</li><li>Node.js · Express</li><li>Serial port</li><li>Arduino</li><li>Temperature / humidity sensor</li>
+      </ol>
+        </div>
+      </details>
+    </article>
+
+    <article class="project" id="p-nq" aria-labelledby="p-nq-h">
+      <div class="pj-row" data-reveal>
+        <div class="pj-text">
+          <div class="pj-kick"><span class="badge ok">Rebuilt</span><span>C, C++, SFML</span></div>
+          <h3 id="p-nq-h" class="pj-title">N-Queens</h3>
+          <p class="pj-lede">A project that shows where I started and how far I have come.</p>
+          <ol class="then-now">
           <li><span>2022</span><p>My first-year university project: a terminal-based N-Queens program in C.</p></li>
           <li><span>Later</span><p>Revisited and rebuilt as a graphical desktop game in C++ with SFML 2.6 and CMake: an 8×8 board, mouse placement, Easy and Hard modes, conflict detection and attacked-square display in Easy Mode.</p></li>
         </ol>
-        <div class="gallery g2">
-          <figure class="shot" data-f="main-window.png"><figcaption class="shot-bar">Main window</figcaption><button class="shot-view" type="button" aria-label="View larger: Main window"><img class="fit" src="images/main-window.png" alt="Main window" loading="lazy" width="1370" height="919"></button></figure>
-          <figure class="shot" data-f="easy-mode.png"><figcaption class="shot-bar">Easy Mode</figcaption><button class="shot-view" type="button" aria-label="View larger: Easy Mode"><img class="fit" src="images/easy-mode.png" alt="Easy Mode" loading="lazy" width="747" height="744"></button></figure>
-          <figure class="shot" data-f="hard-mode.png"><figcaption class="shot-bar">Hard Mode</figcaption><button class="shot-view" type="button" aria-label="View larger: Hard Mode"><img class="fit" src="images/hard-mode.png" alt="Hard Mode" loading="lazy" width="744" height="742"></button></figure>
-          <figure class="shot" data-f="game-settings.png"><figcaption class="shot-bar">Game settings</figcaption><button class="shot-view" type="button" aria-label="View larger: Game settings"><img class="fit" src="images/game-settings.png" alt="Game settings" loading="lazy" width="435" height="703"></button></figure>
+          <a class="repo-link" href="https://github.com/BatuhanCakmak4/nQueens-game" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
         </div>
-        <a class="repo-link" href="https://github.com/BatuhanCakmak4/nQueens-game" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Repository<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
-      </article>
-    </div>
+        <div class="pj-media">
+          <figure class="shot main" data-f="main-window.png"><button class="shot-view" type="button" aria-label="View larger: Main window"><img class="fit" src="images/thumb/main-window.webp" data-full="images/main-window.png" alt="Main window" loading="lazy" width="960" height="644"></button><figcaption class="shot-bar">Main window</figcaption></figure>
+          <div class="thumbs t3">
+            <figure class="shot th" data-f="easy-mode.png"><button class="shot-view" type="button" aria-label="View larger: Easy Mode"><img class="fit" src="images/thumb/easy-mode.webp" data-full="images/easy-mode.png" alt="Easy Mode" loading="lazy" width="480" height="478"></button><figcaption class="shot-bar">Easy Mode</figcaption></figure>
+            <figure class="shot th" data-f="hard-mode.png"><button class="shot-view" type="button" aria-label="View larger: Hard Mode"><img class="fit" src="images/thumb/hard-mode.webp" data-full="images/hard-mode.png" alt="Hard Mode" loading="lazy" width="480" height="479"></button><figcaption class="shot-bar">Hard Mode</figcaption></figure>
+            <figure class="shot th" data-f="game-settings.png"><button class="shot-view" type="button" aria-label="View larger: Game settings"><img class="fit" src="images/thumb/game-settings.webp" data-full="images/game-settings.png" alt="Game settings" loading="lazy" width="435" height="703"></button><figcaption class="shot-bar">Game settings</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -453,6 +510,16 @@
         <span class="repo-top"><svg class="ic" aria-hidden="true"><use href="#i-repo"/></svg>physical-raspberryPi-network-lab<svg class="ic out" aria-hidden="true"><use href="#i-out"/></svg></span>
         <span class="repo-desc">Enterprise Infrastructure Lab: VLANs, Layer 3 routing, DHCP relay, BIND9 and Nginx on real hardware.</span>
         <span class="repo-tags"><i>Aruba 2930F</i><i>Raspberry Pi</i><i>BIND9</i><i>Nginx</i></span>
+      </a>
+      <a class="card repo" href="https://github.com/BatuhanCakmak4/phishguard" target="_blank" rel="noopener noreferrer" data-reveal>
+        <span class="repo-top"><svg class="ic" aria-hidden="true"><use href="#i-repo"/></svg>phishguard<svg class="ic out" aria-hidden="true"><use href="#i-out"/></svg></span>
+        <span class="repo-desc">PhishGuard: a Chrome extension that explains why an email looks risky, with a panel for IT teams.</span>
+        <span class="repo-tags"><i>JavaScript</i><i>Python</i><i>FastAPI</i></span>
+      </a>
+      <a class="card repo" href="https://github.com/BatuhanCakmak4/ccna-packet-tracer-labs" target="_blank" rel="noopener noreferrer" data-reveal>
+        <span class="repo-top"><svg class="ic" aria-hidden="true"><use href="#i-repo"/></svg>ccna-packet-tracer-labs<svg class="ic out" aria-hidden="true"><use href="#i-out"/></svg></span>
+        <span class="repo-desc">CCNA Packet Tracer Labs: 14 labs on routing, VLANs, DHCP, NAT and ACLs.</span>
+        <span class="repo-tags"><i>Cisco IOS</i><i>Packet Tracer</i><i>Wireshark</i></span>
       </a>
       <a class="card repo" href="https://github.com/BatuhanCakmak4/han37-personal-iot-platform" target="_blank" rel="noopener noreferrer" data-reveal>
         <span class="repo-top"><svg class="ic" aria-hidden="true"><use href="#i-repo"/></svg>han37-personal-iot-platform<svg class="ic out" aria-hidden="true"><use href="#i-out"/></svg></span>
