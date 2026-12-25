@@ -125,7 +125,7 @@
   /* Lightbox for every screenshot. */
   var lb = d.getElementById("lb"), lbImg = d.getElementById("lb-img"), lbCap = d.getElementById("lb-cap");
   function openLb(img, caption) {
-    lbImg.src = img.currentSrc || img.src;
+    lbImg.src = img.getAttribute("data-full") || img.currentSrc || img.src;
     lbImg.alt = img.alt;
     lbCap.textContent = caption;
     lb.classList.add("entering");
