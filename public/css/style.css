@@ -556,6 +556,8 @@ main, .footer, .nav-links, .menu nav, .menu-foot { transition: opacity 260ms var
 .shot-view:active img { transform: scale(.99); transition-duration: 160ms; }
 .shot img.left { object-position: 0 50%; }
 .shot.main .shot-view { aspect-ratio: 16 / 10; }
+.shot video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #05090b; }
+.shot video:focus-visible { outline-offset: -3px; }
 .shot.white .shot-view { background: #fff; }
 .shot.main .shot-bar, .shot.cap .shot-bar { height: 30px; padding: 0 12px; border: 0; border-top: 1px solid var(--line); }
 .shot.main .shot-bar::before, .shot.cap .shot-bar::before { display: none; }
