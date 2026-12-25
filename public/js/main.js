@@ -216,6 +216,18 @@
     });
   }
 
+  /* Tab title while the visitor is on another tab; the normal title returns with them. */
+  var pageTitle = null;
+  d.addEventListener("visibilitychange", function () {
+    if (d.hidden) {
+      if (pageTitle === null) pageTitle = d.title;
+      d.title = T("Still here 👀");
+    } else if (pageTitle !== null) {
+      d.title = pageTitle;
+      pageTitle = null;
+    }
+  });
+
   /* Copy email address, with a short confirmation. */
   var copy = d.getElementById("copy"), status = d.getElementById("copy-status"), copyTimer;
   if (copy) {

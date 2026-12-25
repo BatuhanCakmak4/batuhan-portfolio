@@ -11,6 +11,7 @@
     // Head, navigation, shared UI
     ["Batuhan Çakmak – Computer Engineering Student", "Batuhan Çakmak – Bilgisayar Mühendisliği Öğrencisi", "Batuhan Çakmak – Student der Technischen Informatik"],
     ["Batuhan Çakmak is a fourth-year Computer Engineering student at Kadir Has University working on computer networks, cybersecurity foundations, IoT and software projects.", "Batuhan Çakmak, Kadir Has Üniversitesi'nde bilgisayar ağları, siber güvenliğin temelleri, IoT ve yazılım projeleri üzerinde çalışan dördüncü sınıf Bilgisayar Mühendisliği öğrencisidir.", "Batuhan Çakmak studiert im vierten Jahr Technische Informatik an der Kadir-Has-Universität und arbeitet an Computernetzwerken, Grundlagen der Cybersecurity, IoT- und Softwareprojekten."],
+    ["Still here 👀", "Hâlâ buradayım 👀", "Noch da 👀"],
     ["Skip to content", "İçeriğe geç", "Zum Inhalt springen"],
     ["Batuhan Çakmak, back to top", "Batuhan Çakmak, başa dön", "Batuhan Çakmak, nach oben"],
     ["Sections", "Bölümler", "Abschnitte"],
